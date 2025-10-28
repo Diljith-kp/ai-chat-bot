@@ -86,7 +86,7 @@ function renderChatHistory() {
 }
 
 async function getAIResponse(history) {
-    const apiKey = "AIzaSyAjG3fT7YGUjqwLy_Zo4Qhr7JHdyXyNt38";
+    const apiKey = "AIzaSyCpH5nHc3Jm_Nh1T2nS0Q3z51o5FOktSC0";
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${apiKey}`;
 
     const payload = {
@@ -249,5 +249,6 @@ function initialize() {
 
     setPetState('idle');
 }
+
 
 initialize();
